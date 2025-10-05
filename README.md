@@ -144,7 +144,7 @@ Libre d'utilisation. Personnalisez à votre guise !
 
 Pour toute question ou suggestion :
 - 🌐 Site : https://jacoballen.ca
-- 📧 Email : [101289756+Allen-Jacob@users.noreply.github.com]
+- 📧 Email : [contact@jacoballen.ca]
 
 ---
 
