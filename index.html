@@ -4,23 +4,54 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <base href="/">
-  <script>if(location.pathname.startsWith('/en'))document.documentElement.lang='en';</script>
   <title>Jacob Allen - Informatique, réseaux et plein air</title>
   <meta name="description" content="Le portfolio de Jacob Allen : informatique, réseaux, auto-hébergement, sport et projets personnels au Québec.">
-  <link rel="canonical" href="https://jacoballen.ca/">
-  <link rel="alternate" hreflang="fr" href="https://jacoballen.ca/">
-  <link rel="alternate" hreflang="en" href="https://jacoballen.ca/en">
-  <link rel="alternate" hreflang="x-default" href="https://jacoballen.ca/">
+  <link rel="canonical" href="https://www.jacoballen.ca/">
+  <link rel="alternate" hreflang="fr" href="https://www.jacoballen.ca/">
+  <link rel="alternate" hreflang="en" href="https://www.jacoballen.ca/en">
+  <link rel="alternate" hreflang="x-default" href="https://www.jacoballen.ca/">
   <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Jacob Allen">
   <meta property="og:locale" content="fr_CA">
+  <meta property="og:locale:alternate" content="en_CA">
   <meta property="og:title" content="Jacob Allen - Informatique, réseaux et plein air">
   <meta property="og:description" content="Je construis, j’héberge et j’apprends - depuis le Québec.">
-  <meta property="og:url" content="https://jacoballen.ca/">
-  <meta property="og:image" content="https://jacoballen.ca/og.png">
+  <meta property="og:url" content="https://www.jacoballen.ca/">
+  <meta property="og:image" content="https://www.jacoballen.ca/og.png">
+  <meta property="og:image:alt" content="Portfolio de Jacob Allen">
   <meta property="og:image:width" content="1731">
   <meta property="og:image:height" content="909">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:image" content="https://jacoballen.ca/og.png">
+  <meta name="twitter:image" content="https://www.jacoballen.ca/og.png">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Person",
+          "@id": "https://www.jacoballen.ca/#person",
+          "name": "Jacob Allen",
+          "url": "https://www.jacoballen.ca/",
+          "image": "https://www.jacoballen.ca/assets/portrait/jacob-1200.jpg",
+          "sameAs": [
+            "https://github.com/Allen-Jacob",
+            "https://x.com/Bridled01",
+            "https://www.instagram.com/jacob.allen2009/",
+            "https://www.strava.com/athletes/141873421"
+          ],
+          "knowsAbout": ["Informatique", "Réseaux", "Linux", "Docker", "Auto-hébergement"]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://www.jacoballen.ca/#website",
+          "url": "https://www.jacoballen.ca/",
+          "name": "Jacob Allen",
+          "inLanguage": ["fr-CA", "en-CA"],
+          "publisher": { "@id": "https://www.jacoballen.ca/#person" }
+        }
+      ]
+    }
+  </script>
   <link rel="preload" href="assets/fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%23ff5b35'/><text x='50' y='68' text-anchor='middle' font-size='52' font-family='Arial' font-weight='700' fill='white'>J</text></svg>" type="image/svg+xml">
@@ -37,7 +68,7 @@
       <a href="/about">À propos</a>
       <a href="/matos">Matériel</a>
     </nav>
-    <a class="language-switch" href="/en" data-language-switch hreflang="en" aria-label="View this site in English">EN</a>
+    <a class="language-switch" href="/en" hreflang="en" aria-label="View this site in English">EN</a>
     <a class="header-contact" href="mailto:contact@jacoballen.ca"><span class="contact-label">Me contacter</span><span class="contact-short">Contact</span> <span aria-hidden="true">↗</span></a>
   </header>
 
@@ -66,7 +97,7 @@
           <span class="availability"><i aria-hidden="true"></i> CANADA ; Québec</span>
           <h2>Je construis,<br>j’héberge,<br><em>j’apprends.</em></h2>
           <p>Je transforme ma curiosité pour les réseaux et Linux en projets concrets — un service, un conteneur et une idée à la fois.</p>
-          <a class="statement-cta" href="#projets">Voir mes projets <span aria-hidden="true">↓</span></a>
+          <a class="statement-cta" href="/github">Voir mes projets <span aria-hidden="true">↗</span></a>
         </div>
         <div class="orbit" aria-hidden="true"><span class="orbit-core">&lt;/&gt;</span><i></i><i></i><i></i></div>
       </article>
@@ -219,7 +250,6 @@
       });
     }
   </script>
-  <script defer src="i18n.js"></script>
   <script defer src="likes.js"></script>
   <script defer src="effects.js"></script>
 </body>
